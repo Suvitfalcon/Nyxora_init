@@ -1,0 +1,32 @@
+NYXORA - HOW TO RUN (Windows)
+=============================
+
+STEP 1  Install Python (one time)
+  - Go to https://www.python.org/downloads/windows/
+  - Download Python 3.12, run the installer.
+  - IMPORTANT: on the first screen, TICK the box  "Add python.exe to PATH".
+  - Click Install.
+
+STEP 2  Run Nyxora
+  - Unzip this folder somewhere normal, like Documents\Nyxora
+    (do NOT run it from inside the .zip).
+  - Double-click:  START_NYXORA.bat
+  - A black window opens, then the Nyxora dashboard opens in your browser.
+  - Keep the black window open while you use it. Press Ctrl+C there to stop.
+
+STEP 3  Try it
+  - Click "Quick scan" (top right).
+  - Paste something with a secret, e.g.:
+        OPENAI_API_KEY=sk-proj-abcdef1234567890ghijkl
+        password: Tr0ub4dor&3xK
+  - It shows masked findings.
+  - Or go to "Monitoring sources" -> add a project folder to watch files.
+
+IF NOTHING OPENS
+  - If the window says "Python was not found", you skipped the PATH tick in Step 1.
+    Re-install Python and TICK "Add python.exe to PATH", then try again.
+  - The dashboard address is http://127.0.0.1:8765 but you MUST open it with the
+    launcher (it carries a one-time access token). Opening the address by hand
+    will look empty/locked - that is by design.
+
+That's it. No Node.js, no admin rights, no account, no internet needed to run the core.

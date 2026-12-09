@@ -1,0 +1,12 @@
+{
+  "manifest_version":3,
+  "name":"Nyxora — Local Secret Guard",
+  "version":"2.0.0",
+  "description":"Opt-in secret detection in selected tabs. Sends only sanitized findings to your local Nyxora agent.",
+  "minimum_chrome_version":"111",
+  "permissions":["activeTab","scripting","storage","alarms"],
+  "host_permissions":["http://127.0.0.1/*"],
+  "background":{"service_worker":"background.js"},
+  "action":{"default_title":"Nyxora Secret Guard","default_popup":"popup.html"},
+  "incognito":"not_allowed"
+}

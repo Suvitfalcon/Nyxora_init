@@ -1,0 +1,13 @@
+{
+  "name":"nyxora-local-guard","displayName":"Nyxora Local Guard","description":"Opt-in local secret detection for trusted VS Code workspaces.",
+  "version":"2.0.0","publisher":"nyxora-local","engines":{"vscode":"^1.85.0"},"categories":["Other"],
+  "activationEvents":["onStartupFinished"],"main":"./extension.js",
+  "capabilities":{"untrustedWorkspaces":{"supported":false},"virtualWorkspaces":{"supported":false}},
+  "extensionKind":["ui"],
+  "contributes":{"commands":[
+    {"command":"nyxora.pair","title":"Nyxora: Pair with local dashboard"},
+    {"command":"nyxora.enable","title":"Nyxora: Enable in this workspace"},
+    {"command":"nyxora.disable","title":"Nyxora: Disable in this workspace"},
+    {"command":"nyxora.scan","title":"Nyxora: Scan current document"}
+  ]}
+}

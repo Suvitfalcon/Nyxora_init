@@ -1,0 +1,33 @@
+{
+  "edition": "Chromatic 3D / 02",
+  "original_files": 48,
+  "unchanged_original_files": 44,
+  "changed_original_files": [
+    "Nyxora_Windows_App/web/app.js",
+    "Nyxora_Windows_App/web/style.css",
+    "Nyxora_Windows_App/web/index.html",
+    "Nyxora_Windows_App/web/logo.svg"
+  ],
+  "original_controller_preserved": true,
+  "production_build": "passed",
+  "dom_integration_checks": {
+    "passed": 8,
+    "failed": 0,
+    "agent": "isolated simulated fixture"
+  },
+  "camera_choreography_checks": {
+    "passed": 4,
+    "failed": 0
+  },
+  "browser_gpu_validation": "Not performed in this environment",
+  "new_visual_features": [
+    "Three-stage scroll-controlled intro",
+    "Automatic zoom-out reveal",
+    "Reversible zoom-out and zoom-in camera path",
+    "Portal flight and dashboard zoom arrival",
+    "Play/pause automatic sequence",
+    "Touch and keyboard chapter controls",
+    "Chromatic dashboard palette",
+    "Scroll depth and hover tilt"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "cloud_url": "http://YOUR-CLOUD-SERVER:8900",
+  "ingest_key": "PASTE-THE-INGEST-KEY-FROM-NYXORA-CLOUD",
+  "device_id": "alice-laptop",
+  "device_name": "Alice — Windows laptop",
+  "interval_seconds": 8
+}

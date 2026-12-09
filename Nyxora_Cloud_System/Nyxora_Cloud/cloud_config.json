@@ -1,0 +1,7 @@
+{
+  "admin_user": "admin",
+  "admin_salt": "9cce4c92550462408e78710b8652f2c0",
+  "admin_pass_hash": "72b8be54c79d53917128088d0aedf799eb1f1bb6ce4a089771de0061879f4b84",
+  "ingest_key": "U7qCiT2ldv_v3D4194sIkGkirHCLjmsL",
+  "session_hours": 12
+}

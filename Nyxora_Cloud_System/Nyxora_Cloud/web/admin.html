@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Nyxora Cloud — Admin Console</title>
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/admin.css"><script defer src="/admin.js"></script>
+</head><body>
+
+<!-- LOGIN -->
+<div id="login" class="login-wrap">
+  <div class="login-card">
+    <div class="login-brand"><img src="/logo.svg" width="40" height="40" alt=""><div><b>Nyxora Cloud</b><small>ADMIN CONSOLE</small></div></div>
+    <h1>Sign in.</h1>
+    <p>Centralized log console for every connected Nyxora device.</p>
+    <form id="login-form" autocomplete="off">
+      <label for="u">Username</label>
+      <input id="u" name="u" type="text" autocomplete="username" required>
+      <label for="p">Password</label>
+      <input id="p" name="p" type="password" autocomplete="current-password" required>
+      <button type="submit" class="btn primary" id="login-btn">Enter console</button>
+      <div id="login-error" class="login-error" role="alert"></div>
+    </form>
+    <div class="login-foot"><i></i>Only masked log metadata is stored. No raw secrets ever reach the cloud.</div>
+  </div>
+</div>
+
+<!-- CONSOLE -->
+<div id="console" class="console hidden">
+  <aside class="side">
+    <div class="brand"><img src="/logo.svg" width="34" height="34" alt=""><span>Nyxora<span class="dot">.</span><small>CLOUD CONSOLE</small></span></div>
+    <nav>
+      <button class="nav active" data-view="overview"><span class="ic">▦</span>Overview</button>
+      <button class="nav" data-view="devices"><span class="ic">▣</span>Devices</button>
+      <button class="nav" data-view="logs"><span class="ic">≡</span>Logs</button>
+    </nav>
+    <div class="side-foot"><button class="btn ghost small" id="logout">Sign out</button><div class="side-note"><i></i>Masked metadata only</div></div>
+  </aside>
+  <main>
+    <header class="top"><div><div class="eyebrow">CENTRALIZED MONITORING</div><h2 id="view-title">Overview<span class="dot">.</span></h2></div>
+      <div class="top-right"><span class="live"><i></i><span id="conn">live</span></span><span id="clock">—</span></div></header>
+
+    <section id="overview-view" class="view">
+      <div class="stats">
+        <div class="stat"><div class="stat-k">Connected devices</div><div class="stat-v" id="s-devices">0</div><div class="stat-f"><span id="s-online">0</span> online now</div></div>
+        <div class="stat"><div class="stat-k">Total log events</div><div class="stat-v" id="s-logs">0</div><div class="stat-f">across all devices</div></div>
+        <div class="stat"><div class="stat-k">Critical findings</div><div class="stat-v amber" id="s-crit">0</div><div class="stat-f">need rotation</div></div>
+        <div class="stat"><div class="stat-k">Ingest</div><div class="stat-v green" id="s-rate">—</div><div class="stat-f">last activity</div></div>
+      </div>
+      <div class="panel"><div class="panel-h"><h3>Recent log events</h3><span class="muted">newest first · all devices</span></div><div id="recent-logs"></div></div>
+    </section>
+
+    <section id="devices-view" class="view hidden">
+      <div class="panel"><div class="panel-h"><h3>Connected Nyxora devices</h3><span class="muted" id="dev-count"></span></div><div id="device-list"></div></div>
+    </section>
+
+    <section id="logs-view" class="view hidden">
+      <div class="panel"><div class="panel-h"><h3>Log stream</h3>
+        <select id="log-device"><option value="">All devices</option></select></div>
+        <div id="log-table"></div></div>
+    </section>
+  </main>
+</div>
+</body></html>

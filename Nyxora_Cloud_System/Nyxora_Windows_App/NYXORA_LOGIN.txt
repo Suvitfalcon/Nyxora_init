@@ -1,0 +1,6 @@
+Nyxora dashboard sign-in
+========================
+username: admin
+password: 60q4V3OV
+
+Change it by deleting the stored database and restarting (a new one is generated).

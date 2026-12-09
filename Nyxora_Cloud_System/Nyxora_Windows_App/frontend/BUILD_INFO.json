@@ -1,0 +1,18 @@
+{
+  "framework": "React Three Fiber",
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.186.1"
+  },
+  "output": [
+    "web/index.html",
+    "web/app.js",
+    "web/style.css",
+    "web/logo.svg"
+  ],
+  "bundledModules": 31,
+  "externalRuntimeImports": 0,
+  "backendChanges": false
+}

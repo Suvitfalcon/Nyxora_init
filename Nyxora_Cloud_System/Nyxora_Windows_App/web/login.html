@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>Nyxora — Sign in</title>
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/login.css"><script defer src="/login.js"></script>
+</head><body>
+<div class="bg" aria-hidden="true"></div>
+<div class="card">
+  <div class="brand"><img src="/logo.svg" width="42" height="42" alt=""><div><b>Nyxora</b><small>ENDPOINT SECURITY</small></div></div>
+  <h1>Welcome back<span class="dot">.</span></h1>
+  <p>Sign in to your local secret-exposure workspace. Credentials stay on this device.</p>
+  <form id="f" autocomplete="off">
+    <label for="u">Username</label>
+    <input id="u" type="text" autocomplete="username" required autofocus>
+    <label for="p">Password</label>
+    <input id="p" type="password" autocomplete="current-password" required>
+    <button type="submit" class="btn" id="go">Unlock workspace</button>
+    <div id="err" class="err" role="alert"></div>
+  </form>
+  <div class="foot"><i></i>Local sign-in · your data never leaves this machine unless you enable cloud sync.</div>
+</div>
+</body></html>
